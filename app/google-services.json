@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "982026333795",
+    "project_id": "skin-app-51d7d",
+    "storage_bucket": "skin-app-51d7d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982026333795:android:8e763eb35b012026e85256",
+        "android_client_info": {
+          "package_name": "com.alicandogru.skinapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCi2d0CkTWTYvj9ZLuiShwvoFWpxikZJ8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
